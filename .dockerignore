@@ -1,0 +1,11 @@
+node_modules
+.git
+.github
+.vscode
+.env*
+*.md
+coverage
+!config/
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
